@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">ETC10126 Antenna and Radio-Wave Propagation</title>
+  <desc id="desc">Course portfolio banner with English text and a separated antenna array illustration.</desc>
+  <rect width="1200" height="360" fill="#161616"/>
+  <rect x="0" y="0" width="14" height="360" fill="#0f62fe"/>
+  <rect x="54" y="54" width="650" height="4" fill="#0f62fe"/>
+  <text x="54" y="104" fill="#c6c6c6" font-family="Segoe UI, Arial, sans-serif" font-size="21" letter-spacing="1.2">ETC10126  |  23DTV_CLC1</text>
+  <text x="54" y="174" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="47" font-weight="600">Antenna and Radio-Wave</text>
+  <text x="54" y="230" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="47" font-weight="600">Propagation</text>
+  <text x="54" y="286" fill="#c6c6c6" font-family="Segoe UI, Arial, sans-serif" font-size="22">Fields  |  Radiation  |  Polarization  |  Arrays  |  Propagation</text>
+  <text x="54" y="323" fill="#8d8d8d" font-family="Segoe UI, Arial, sans-serif" font-size="18">Luong Hai Long  |  Student ID 22207056</text>
+
+  <rect x="760" y="42" width="388" height="276" fill="#262626" stroke="#525252" stroke-width="1"/>
+  <text x="790" y="82" fill="#c6c6c6" font-family="Segoe UI, Arial, sans-serif" font-size="17">ARRAY PATTERN STUDY</text>
+  <g transform="translate(952 190)">
+    <path d="M 0 -92 C 72 -76 116 -38 126 0 C 116 38 72 76 0 92 C 22 50 26 24 26 0 C 26 -24 22 -50 0 -92 Z" fill="#0f62fe" opacity="0.86"/>
+    <path d="M 0 -92 C -72 -76 -116 -38 -126 0 C -116 38 -72 76 0 92 C -22 50 -26 24 -26 0 C -26 -24 -22 -50 0 -92 Z" fill="#78a9ff" opacity="0.74"/>
+    <rect x="-4" y="-78" width="8" height="156" fill="#ffffff"/>
+    <circle cx="0" cy="-58" r="8" fill="#161616" stroke="#ffffff" stroke-width="3"/>
+    <circle cx="0" cy="-29" r="8" fill="#161616" stroke="#ffffff" stroke-width="3"/>
+    <circle cx="0" cy="0" r="8" fill="#161616" stroke="#ffffff" stroke-width="3"/>
+    <circle cx="0" cy="29" r="8" fill="#161616" stroke="#ffffff" stroke-width="3"/>
+    <circle cx="0" cy="58" r="8" fill="#161616" stroke="#ffffff" stroke-width="3"/>
+  </g>
+  <rect x="790" y="288" width="328" height="2" fill="#525252"/>
+  <text x="790" y="308" fill="#8d8d8d" font-family="Segoe UI, Arial, sans-serif" font-size="15">SOLID GEOMETRY  |  NO MOVING TEXT</text>
+</svg>

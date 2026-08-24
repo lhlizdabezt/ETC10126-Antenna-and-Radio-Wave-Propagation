@@ -1,0 +1,97 @@
+# Local agent and editor state
+.agents/
+.codex/
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store
+
+# Generated render, OCR, QA, and scratch data
+tmp/
+preview/
+preview_*/
+qa_*/
+audit/
+audit_*/
+mineru_output/
+mineru_*/
+work_*/
+_source_render/
+_typst_probe.pdf
+
+# Public helper allowlist
+scripts/*.py
+!scripts/render_course_motion.py
+
+# Retained templates and raw lecturer or classroom evidence
+template_ref/
+lectures/
+figures/
+03-Jul/
+10-07/
+Ngay19thang6/
+Tuan26thang6/
+HInhAnhChupNgay17Thang7Nam2026/
+HinhAnhThayGhiTrenBang/
+Bài 2a-20260717/
+Bài 3-20260717/
+2026*.jpg
+
+# Binary artifacts are private by default. Public files are allowlisted below.
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.zip
+*.TTF
+assets/*.svg
+
+!assets/clc1_geometry_angles.png
+!assets/beginner_cau2_geometry.png
+!assets/beginner_cau2_pipeline.png
+!assets/beginner_clc1_sign_pipeline.png
+!assets/beginner_theta_phi_views.png
+!assets/mock_clc1_variant01_c1.png
+!assets/mock_clc1_variant01_c2.png
+!assets/github/course-evidence-motion.gif
+!assets/github/course-evidence-preview.png
+!assets/github/course-hero.svg
+
+!KyThiCuoiKy_20260818/Bo_Bai_Tap_Trong_Tam_Cuoi_Ky_20260818.pdf
+!KyThiCuoiKy_20260818/De_Cuong_Cuoi_Ky_Anten_Truyen_Song_20260818.pdf
+!KyThiCuoiKy_20260818/Phieu_A4_Hai_Mat_Cuoi_Ky_20260818.pdf
+!KyThiCuoiKy_20260818/So_Tay_Doi_So_Luong_Giac_Casio_Friis_2b_20260818.pdf
+
+!Loi_Giai_Tung_Buoc_De_Lan3_CLC1_Mang_Anten_20260730.pdf
+!Trong_Tam_De_Lan3_CLC1_Mang_Anten_20260730.pdf
+!Phieu_Thi_Lan3_CLC1_Mang_Anten_20260730.pdf
+!Note_Bai_3_Anten_Day_Tuyen_Tinh_20260717.pdf
+!De_Cuong_On_Thi_Anten_Truyen_Song_20260717.pdf
+!Phieu_On_Thi_Nhanh_Anten_2b_Bai3_20260717.pdf
+!Cuu_Diem_CLC1_Tu_Hinh_Den_Cong_Thuc_20260723.pdf
+!Phieu_Goc_Tx_Rx_CLC1_20260723.pdf
+!De_Thi_Thu_CLC1_Bien_The_01_20260723.pdf
+!Loi_Giai_De_Thi_Thu_CLC1_Bien_The_01_20260723.pdf
+!Chuong_2b_LoiGiai_20260703.pdf
+
+# Typst sources are private by default. Public files are allowlisted below.
+*.typ
+!KyThiCuoiKy_20260818/style.typ
+!KyThiCuoiKy_20260818/Bo_Bai_Tap_Trong_Tam_Cuoi_Ky_20260818.typ
+!KyThiCuoiKy_20260818/De_Cuong_Cuoi_Ky_Anten_Truyen_Song_20260818.typ
+!KyThiCuoiKy_20260818/Phieu_A4_Hai_Mat_Cuoi_Ky_20260818.typ
+!KyThiCuoiKy_20260818/So_Tay_Doi_So_Luong_Giac_Casio_Friis_2b_20260818.typ
+!Loi_Giai_Tung_Buoc_De_Lan3_CLC1_Mang_Anten_20260730.typ
+!Trong_Tam_De_Lan3_CLC1_Mang_Anten_20260730.typ
+!Phieu_Thi_Lan3_CLC1_Mang_Anten_20260730.typ
+!Note_Bai_3_Anten_Day_Tuyen_Tinh_20260717.typ
+!De_Cuong_On_Thi_Anten_Truyen_Song_20260717.typ
+!Phieu_On_Thi_Nhanh_Anten_2b_Bai3_20260717.typ
+!Cuu_Diem_CLC1_Tu_Hinh_Den_Cong_Thuc_20260723.typ
+!Phieu_Goc_Tx_Rx_CLC1_20260723.typ
+!De_Thi_Thu_CLC1_Bien_The_01_20260723.typ
+!Loi_Giai_De_Thi_Thu_CLC1_Bien_The_01_20260723.typ
+!Chuong_2b_LoiGiai_20260703.typ

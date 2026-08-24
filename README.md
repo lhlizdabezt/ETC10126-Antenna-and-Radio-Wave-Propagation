@@ -1,0 +1,139 @@
+<p align="center">
+  <img src="assets/github/course-hero.svg" alt="ETC10126 Antenna and Radio-Wave Propagation course portfolio" width="100%" />
+</p>
+
+<h1 align="center">ETC10126 Antenna and Radio-Wave Propagation</h1>
+
+<p align="center">
+  <a href="https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/latest"><img src="https://img.shields.io/badge/Release-v1.0.0-0F62FE?style=flat-square" alt="Release v1.0.0" /></a>
+  <img src="https://img.shields.io/badge/Class-23DTV__CLC1-161616?style=flat-square" alt="Class 23DTV CLC1" />
+  <img src="https://img.shields.io/badge/Author-Luong%20Hai%20Long-161616?style=flat-square" alt="Author Luong Hai Long" />
+  <img src="https://img.shields.io/badge/Student%20ID-22207056-161616?style=flat-square" alt="Student ID 22207056" />
+  <img src="https://img.shields.io/badge/Typst-Source-0F62FE?style=flat-square" alt="Typst source" />
+  <img src="https://img.shields.io/badge/MATLAB-Studies-0F62FE?style=flat-square" alt="MATLAB studies" />
+</p>
+
+This repository presents lecturer-aligned coursework for antenna theory and radio-wave propagation. It pairs complete Typst derivations with compiled study artifacts, MATLAB pattern analysis, calculator safeguards, and explicit validation boundaries.
+
+<p align="center">
+  <img src="assets/github/course-evidence-motion.gif" alt="Animated course evidence overview for fields, antenna parameters, arrays, and propagation" width="900" />
+</p>
+
+## Course context
+
+| Field | Value |
+|---|---|
+| Course | Antenna and Radio-Wave Propagation |
+| Official course title | Anten va truyen song |
+| Course code | ETC10126 |
+| Class | 23DTV_CLC1 |
+| Program | Electronics and Telecommunications Engineering |
+| Institution | VNUHCM - University of Science |
+| Author | Luong Hai Long, Student ID 22207056 |
+| Artifact language | Vietnamese academic source material with US English repository navigation |
+
+## Engineering evidence
+
+| Area | What is demonstrated | Evidence |
+|---|---|---|
+| Electromagnetic foundations | Coordinate systems, radiation fields, Poynting vector, power density, and far-zone assumptions | Typst notes and rendered PDFs |
+| Antenna parameters | Radiation intensity, beamwidth, directivity, gain, polarization, polarization loss factor, and Friis transmission | Worked derivations and review sheets |
+| Linear-wire antennas | Source-to-field reasoning, vector potential, short dipoles, current distributions, and radiation resistance | Detailed chapter notes and mock-exam solutions |
+| Antenna arrays | Array-factor geometry, broadside and endfire phase conventions, pattern multiplication, and sign checks | MATLAB scripts and verified two-page solution |
+| Propagation | Large-scale propagation review, link calculations, angle conversion, and calculator workflows | Final-exam outline and compact handbooks |
+| Reproducibility | Source and PDF pairs, explicit assumptions, validation notes, and release-backed artifacts | Typst, MATLAB, release assets, and this repository map |
+
+## Featured artifacts
+
+| Purpose | PDF | Editable source |
+|---|---|---|
+| Final-exam study outline | [Open PDF](KyThiCuoiKy_20260818/De_Cuong_Cuoi_Ky_Anten_Truyen_Song_20260818.pdf) | [Open Typst](KyThiCuoiKy_20260818/De_Cuong_Cuoi_Ky_Anten_Truyen_Song_20260818.typ) |
+| Two-sided A4 rapid-review sheet | [Open PDF](KyThiCuoiKy_20260818/Phieu_A4_Hai_Mat_Cuoi_Ky_20260818.pdf) | [Open Typst](KyThiCuoiKy_20260818/Phieu_A4_Hai_Mat_Cuoi_Ky_20260818.typ) |
+| Focused final-exam problem set | [Open PDF](KyThiCuoiKy_20260818/Bo_Bai_Tap_Trong_Tam_Cuoi_Ky_20260818.pdf) | [Open Typst](KyThiCuoiKy_20260818/Bo_Bai_Tap_Trong_Tam_Cuoi_Ky_20260818.typ) |
+| Trigonometry, Casio, Friis, and Chapter 2b handbook | [Open PDF](KyThiCuoiKy_20260818/So_Tay_Doi_So_Luong_Giac_Casio_Friis_2b_20260818.pdf) | [Open Typst](KyThiCuoiKy_20260818/So_Tay_Doi_So_Luong_Giac_Casio_Friis_2b_20260818.typ) |
+| Antenna-array step-by-step solution | [Open PDF](Loi_Giai_Tung_Buoc_De_Lan3_CLC1_Mang_Anten_20260730.pdf) | [Open Typst](Loi_Giai_Tung_Buoc_De_Lan3_CLC1_Mang_Anten_20260730.typ) |
+| Linear-wire antenna note | [Open PDF](Note_Bai_3_Anten_Day_Tuyen_Tinh_20260717.pdf) | [Open Typst](Note_Bai_3_Anten_Day_Tuyen_Tinh_20260717.typ) |
+| CLC1 mock examination and solution | [Exam PDF](De_Thi_Thu_CLC1_Bien_The_01_20260723.pdf) and [solution PDF](Loi_Giai_De_Thi_Thu_CLC1_Bien_The_01_20260723.pdf) | [Exam Typst](De_Thi_Thu_CLC1_Bien_The_01_20260723.typ) and [solution Typst](Loi_Giai_De_Thi_Thu_CLC1_Bien_The_01_20260723.typ) |
+
+## Repository map
+
+| Path or pattern | Role | Publication status |
+|---|---|---|
+| `KyThiCuoiKy_20260818/` | Final-exam outline, problem packet, rapid-review sheet, and calculation handbook | Source and final PDFs included; render cache excluded |
+| `assets/` | Diagrams required by published Typst sources | Included |
+| `assets/github/` | English repository hero and motion asset | Included |
+| `*.typ` | Selected lecturer-aligned study and exam sources | Included by explicit allowlist |
+| `*.m` | MATLAB radiation-pattern and array-factor exercises | Included |
+| `lectures/`, board-photo folders, and old exam scans | Lecturer or classroom evidence | Local only |
+| `tmp/`, `preview*/`, `qa*/`, `audit*/`, `mineru*/`, and `work*/` | Generated render, OCR, and QA intermediates | Local only |
+| `.agents/`, `.codex/`, and `template_ref/` | Local tooling and retained templates | Local only |
+
+## Build and review
+
+### Compile a Typst artifact
+
+```powershell
+typst compile "KyThiCuoiKy_20260818\De_Cuong_Cuoi_Ky_Anten_Truyen_Song_20260818.typ"
+```
+
+The final-exam files import `KyThiCuoiKy_20260818/style.typ`. Other published notes are self-contained or use the checked-in `assets/` diagrams and the Typst Universe `cetz` package.
+
+### Run the MATLAB studies
+
+Open a published `.m` file in MATLAB and run it from the repository root. The scripts identify whether the radial coordinate represents a field pattern, array factor, or total normalized pattern. They support independent numerical and graphical review; they do not replace the written derivation. This release was structurally validated without a local MATLAB runtime, so it does not claim a fresh MATLAB execution.
+
+### Regenerate the repository motion asset
+
+```powershell
+python -X utf8 scripts\render_course_motion.py
+```
+
+## Validation record
+
+- The antenna-array solution was previously cold-audited as a two-page A4 artifact with a valid text layer and page bounds.
+- Its geometry checks covered 200 randomized cases, its array-factor equivalence checks covered 1,150 randomized cases, and three phase-sign cases were verified.
+- Published Typst sources are recompiled before a release. Final PDFs are checked for page count, missing glyphs, replacement characters, empty pages, clipping, and filename integrity.
+- The motion asset is checked for dimensions, frame count, file size, ASCII-safe text, and representative-frame readability.
+
+## Academic use and provenance
+
+The repository contains study material authored by Luong Hai Long from course notes, assigned exercises, and lecturer conventions. Raw lecture slides, classroom photographs, historical exam scans, OCR output, and template references are intentionally excluded from the public history. The material is a study portfolio, not an official course publication and not a statement that notes are permitted in an examination room.
+
+## FAQ
+
+<details>
+<summary><strong>Why are the study artifacts in Vietnamese?</strong></summary>
+
+The course was taught in Vietnamese. The source documents retain the lecturer's notation and classroom terminology. Repository navigation, metadata, captions, labels, release notes, and new visual assets use US English.
+</details>
+
+<details>
+<summary><strong>Which artifact should I read first?</strong></summary>
+
+Start with the final-exam study outline, then use the two-sided A4 sheet for rapid review. Open the linear-wire and antenna-array sources when a complete derivation is required.
+</details>
+
+<details>
+<summary><strong>How should the MATLAB plots be interpreted?</strong></summary>
+
+Read the variable definition before comparing plots. A radial coordinate may be field amplitude, normalized array factor, or the product pattern. Squaring an amplitude pattern converts it to a power pattern only once.
+</details>
+
+<details>
+<summary><strong>What calculator setting is most likely to cause an error?</strong></summary>
+
+Angle mode. Check Degree or Radian before substitution, keep the mode consistent within a calculation, and verify one known-angle result before continuing.
+</details>
+
+<details>
+<summary><strong>Can these sheets be brought into an examination?</strong></summary>
+
+Only with explicit lecturer approval. A historical paper-note allowance does not establish the rules for a current examination.
+</details>
+
+## Contact
+
+- GitHub: [lhlizdabezt](https://github.com/lhlizdabezt)
+- LinkedIn: [linkedin.com/in/lhlizdabezt](https://www.linkedin.com/in/lhlizdabezt)
+- Work email: [luonghailong.work@gmail.com](mailto:luonghailong.work@gmail.com)
+- Student email: [22207056@student.hcmus.edu.vn](mailto:22207056@student.hcmus.edu.vn)
