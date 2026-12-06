@@ -7,12 +7,12 @@ N = 4;
 d = 0.3*lambda;
 beta = 0;
 
-% ============ Do thi 3D============
-theta = 0: pi/100 :pi; % goc ngang
+% Three-dimensional element pattern.
+theta = 0: pi/100 :pi; % Polar angle from the positive z-axis
 phi = 0: 2*pi/100 :2*pi;
 [phi,theta] = meshgrid(phi,theta);
 
-% -------- Anten tham chieu
+% Element amplitude
 r_ref = sqrt(1 - sin(theta).^2 .* sin(phi).^2);
 
 [x,y,z] = sph2cart(phi,pi/2 - theta,r_ref);
@@ -21,22 +21,22 @@ surf(x,y,z)
 xlabel('x'); ylabel('y'); zlabel('z')
 grid on
 
-%============== Anten tham chieu -- Do thi 2D -- theta Oxz ================
+% Element amplitude in the x-z plane.
 phi = 0;
 theta = 0:0.01:2*pi;
-% -------- Anten tham chieu
-r_Oyz = sqrt(1 - sin(theta).^2 .* sin(phi).^2);
+% Element amplitude
+r_Oxz = sqrt(1 - sin(theta).^2 .* sin(phi).^2);
 
 figure(2);
-h = polarplot(theta,r_Oyz,'-r','linewidth',1.5);
+h = polarplot(theta,r_Oxz,'-r','linewidth',1.5);
 ax = ancestor(h, 'polaraxes');
 ax.ThetaZeroLocation = 'top';
 ax.ThetaDir = 'clockwise';
 
-%============== Anten tham chieu -- Do thi 2D -- phi Oxy ==================
+% Element amplitude in the x-y plane.
 theta = pi/2;
 phi = 0:0.01:2*pi;
-% -------- Anten tham chieu
+% Element amplitude
 r_Oxy = sqrt(1 - sin(theta).^2 .* sin(phi).^2);
 
 figure(3);
@@ -46,12 +46,12 @@ ax.ThetaZeroLocation = 'top';
 ax.ThetaDir = 'clockwise';
 
 
-% -------- AFRAC
-theta = 0:pi/100:pi; % goc ngang
+% Normalized array-factor amplitude
+theta = 0:pi/100:pi; % Polar angle from the positive z-axis
 phi = 0:2*pi/100:2*pi;
 [phi,theta] = meshgrid(phi,theta);
 xi = beta + k*d*cos(theta);
-r_ARFAC = 1/N * abs(sin(xi*N/2) ./ sin(xi/2));
+r_ARFAC = normalized_array_factor(xi, N);
 
 [x,y,z] = sph2cart(phi,pi/2 - theta,r_ARFAC);
 figure(4)
@@ -59,7 +59,7 @@ surf(x,y,z)
 xlabel('x'); ylabel('y'); zlabel('z')
 grid on
 
-% -------- Toan Mang
+% Combined element and array-factor amplitude
 r = r_ref .* r_ARFAC;
 
 [x,y,z] = sph2cart(phi,pi/2 - theta,r);
@@ -68,20 +68,32 @@ surf(x,y,z)
 xlabel('x'); ylabel('y'); zlabel('z')
 grid on
 
-%=========================Do thi 2D -- theta ==============================
+% Combined amplitude in the x-z plane.
 phi = 0;
-theta = 0:0.01:2*pi;
-% -------- Anten tham chieu
+theta = linspace(0, 2*pi, 1001);
+% Element amplitude
 r_ref = sqrt(1 - sin(theta).^2 .* sin(phi).^2);
-% -------- AFRAC
+% Normalized array-factor amplitude
 xi = beta + k*d*cos(theta);
-r_ARFAC = 1/N * abs(sin(xi*N/2) ./ sin(xi/2));
-% -------- Toan Mang
+r_ARFAC = normalized_array_factor(xi, N);
+% Combined element and array-factor amplitude
 r = r_ref .* r_ARFAC;
 
-figure(6);
-h = polarplot(theta,r,'-r','linewidth',1.5);
+outputFigure = figure(6);
+outputFigure.Color = 'white';
+h = polarplot(theta, r, 'Color', [0.07 0.31 0.55], 'LineWidth', 1.8);
 ax = ancestor(h, 'polaraxes');
 ax.ThetaZeroLocation = 'top';
 ax.ThetaDir = 'clockwise';
 % %
+
+ax.Color = 'white';
+ax.ThetaColor = [0.14 0.18 0.23];
+ax.RColor = ax.ThetaColor;
+ax.RAxisLocation = 30;
+ax.GridColor = [0.54 0.6 0.66];
+ax.GridAlpha = 0.45;
+ax.Toolbar.Visible = 'off';
+rlim(ax, [0 1]);
+title(ax, {'Broadside amplitude pattern', ...
+    'Four elements at 0.3 wavelengths, x-z plane'}, 'Color', ax.ThetaColor);

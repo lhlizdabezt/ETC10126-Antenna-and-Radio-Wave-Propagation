@@ -5,19 +5,20 @@
 <h1 align="center">ETC10126 Antenna and Radio-Wave Propagation</h1>
 
 <p align="center">
-  <a href="https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/latest"><img src="https://img.shields.io/badge/Release-v1.0.0-0F62FE?style=flat-square" alt="Release v1.0.0" /></a>
+  <a href="https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/latest"><img src="https://img.shields.io/github/v/release/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation?style=flat-square" alt="Latest release" /></a>
   <img src="https://img.shields.io/badge/Class-23DTV__CLC1-161616?style=flat-square" alt="Class 23DTV CLC1" />
   <img src="https://img.shields.io/badge/Author-Luong%20Hai%20Long-161616?style=flat-square" alt="Author Luong Hai Long" />
-  <img src="https://img.shields.io/badge/Student%20ID-22207056-161616?style=flat-square" alt="Student ID 22207056" />
   <img src="https://img.shields.io/badge/Typst-Source-0F62FE?style=flat-square" alt="Typst source" />
   <img src="https://img.shields.io/badge/MATLAB-Studies-0F62FE?style=flat-square" alt="MATLAB studies" />
 </p>
 
-This repository presents lecturer-aligned coursework for antenna theory and radio-wave propagation. It pairs complete Typst derivations with compiled study artifacts, MATLAB pattern analysis, calculator safeguards, and explicit validation boundaries.
+This repository presents worked examples for antenna theory and radio-wave propagation. It includes Typst derivations, MATLAB radiation-pattern models, and review notes on array geometry, far-field assumptions, and link-budget calculations.
 
 <p align="center">
   <img src="assets/github/course-evidence-motion.gif" alt="Animated course evidence overview for fields, antenna parameters, arrays, and propagation" width="900" />
 </p>
+
+The [v1.0.0 release](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/tag/v1.0.0) contains the exam study pack. The [latest release](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/latest) provides the updated MATLAB studies and the exported broadside plot.
 
 ## Course context
 
@@ -29,7 +30,7 @@ This repository presents lecturer-aligned coursework for antenna theory and radi
 | Class | 23DTV_CLC1 |
 | Program | Electronics and Telecommunications Engineering |
 | Institution | VNUHCM - University of Science |
-| Author | Luong Hai Long, Student ID 22207056 |
+| Author | Luong Hai Long |
 | Artifact language | Vietnamese academic source material with US English repository navigation |
 
 ## Engineering evidence
@@ -80,7 +81,19 @@ The final-exam files import `KyThiCuoiKy_20260818/style.typ`. Other published no
 
 ### Run the MATLAB studies
 
-Open a published `.m` file in MATLAB and run it from the repository root. The scripts identify whether the radial coordinate represents a field pattern, array factor, or total normalized pattern. They support independent numerical and graphical review; they do not replace the written derivation. This release was structurally validated without a local MATLAB runtime, so it does not claim a fresh MATLAB execution.
+Open a published `.m` file in MATLAB and run it from the repository root. The plots distinguish element amplitude, normalized array-factor amplitude, and their product. MATLAB R2025b ran all seven studies and generated 19 figures. All sampled surface coordinates were finite.
+
+The two array studies use the magnitude of the average of the element phasors. This evaluates to one when adjacent elements differ by an integer multiple of 2π radians. The implementation reproduces the closed-form sine ratio away from those points and avoids undefined samples at in-phase points. The finite-sum check used 1,000 off-zero offsets in [−π, π], five integer multiples of 2π, and the four-element null at π/2.
+
+![Polar plot of the normalized four-element broadside pattern with equal lobes at 90 and 270 degrees in the x-z plane](assets/github/four-element-broadside-pattern.png)
+
+Figure 1. Calculated amplitude for four elements spaced 0.3 wavelengths apart, with zero progressive phase. The x-z cut has unit element amplitude, so the combined pattern equals the array-factor amplitude. Regenerate the plot with:
+
+```matlab
+BroadSide_EndFire_BaiHoc
+exportgraphics(figure(6), 'assets/github/four-element-broadside-pattern.png', ...
+    'Resolution', 160, 'BackgroundColor', 'white', 'Padding', 18)
+```
 
 ### Regenerate the repository motion asset
 
@@ -136,4 +149,3 @@ Only with explicit lecturer approval. A historical paper-note allowance does not
 - GitHub: [lhlizdabezt](https://github.com/lhlizdabezt)
 - LinkedIn: [linkedin.com/in/lhlizdabezt](https://www.linkedin.com/in/lhlizdabezt)
 - Work email: [luonghailong.work@gmail.com](mailto:luonghailong.work@gmail.com)
-- Student email: [22207056@student.hcmus.edu.vn](mailto:22207056@student.hcmus.edu.vn)
