@@ -95,3 +95,14 @@ assets/*.svg
 !De_Thi_Thu_CLC1_Bien_The_01_20260723.typ
 !Loi_Giai_De_Thi_Thu_CLC1_Bien_The_01_20260723.typ
 !Chuong_2b_LoiGiai_20260703.typ
+
+# English Chapter 2a report and generated plots
+!chapter-2a/antenna-parameters.pdf
+!chapter-2a/antenna-parameters.typ
+!chapter-2a/figures/
+!chapter-2a/figures/bai5_pattern.png
+!chapter-2a/figures/bai8_pattern.png
+!chapter-2a/figures/bai11_patterns.png
+!chapter-2a/figures/bai14_patterns.png
+!chapter-2a/figures/bai15_pattern.png
+!chapter-2a/figures/bai16_pattern.png

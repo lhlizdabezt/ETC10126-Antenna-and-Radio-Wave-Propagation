@@ -18,7 +18,7 @@ This repository presents worked examples for antenna theory and radio-wave propa
   <img src="assets/github/course-evidence-motion.gif" alt="Animated course evidence overview for fields, antenna parameters, arrays, and propagation" width="900" />
 </p>
 
-The [v1.0.0 release](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/tag/v1.0.0) contains the exam study pack. The [latest release](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/latest) provides the updated MATLAB studies and the exported broadside plot.
+The [v1.0.0 release](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/tag/v1.0.0) contains the exam study pack. [v1.0.1](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/tag/v1.0.1) provides the updated MATLAB studies and broadside plot. The [latest release](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/latest) contains the English Chapter 2a report and six reproducible radiation-pattern plots.
 
 ## Course context
 
@@ -31,7 +31,7 @@ The [v1.0.0 release](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-W
 | Program | Electronics and Telecommunications Engineering |
 | Institution | VNUHCM - University of Science |
 | Author | Luong Hai Long |
-| Artifact language | Vietnamese academic source material with US English repository navigation |
+| Artifact language | US English Chapter 2a report and repository documentation, with selected Vietnamese coursework artifacts |
 
 ## Engineering evidence
 
@@ -48,6 +48,7 @@ The [v1.0.0 release](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-W
 
 | Purpose | PDF | Editable source |
 |---|---|---|
+| [Chapter 2a fundamental antenna parameters](chapter-2a/README.md) | [Open PDF](chapter-2a/antenna-parameters.pdf) | [Open Typst](chapter-2a/antenna-parameters.typ) |
 | Final-exam study outline | [Open PDF](KyThiCuoiKy_20260818/De_Cuong_Cuoi_Ky_Anten_Truyen_Song_20260818.pdf) | [Open Typst](KyThiCuoiKy_20260818/De_Cuong_Cuoi_Ky_Anten_Truyen_Song_20260818.typ) |
 | Two-sided A4 rapid-review sheet | [Open PDF](KyThiCuoiKy_20260818/Phieu_A4_Hai_Mat_Cuoi_Ky_20260818.pdf) | [Open Typst](KyThiCuoiKy_20260818/Phieu_A4_Hai_Mat_Cuoi_Ky_20260818.typ) |
 | Focused final-exam problem set | [Open PDF](KyThiCuoiKy_20260818/Bo_Bai_Tap_Trong_Tam_Cuoi_Ky_20260818.pdf) | [Open Typst](KyThiCuoiKy_20260818/Bo_Bai_Tap_Trong_Tam_Cuoi_Ky_20260818.typ) |
@@ -60,6 +61,7 @@ The [v1.0.0 release](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-W
 
 | Path or pattern | Role | Publication status |
 |---|---|---|
+| `chapter-2a/` | Sixteen derivations, six plots, and figure-generation source | English report and source included |
 | `KyThiCuoiKy_20260818/` | Final-exam outline, problem packet, rapid-review sheet, and calculation handbook | Source and final PDFs included; render cache excluded |
 | `assets/` | Diagrams required by published Typst sources | Included |
 | `assets/github/` | English repository hero and motion asset | Included |
