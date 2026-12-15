@@ -18,7 +18,19 @@ This repository presents worked examples for antenna theory and radio-wave propa
   <img src="assets/github/course-evidence-motion.gif" alt="Animated course evidence overview for fields, antenna parameters, arrays, and propagation" width="900" />
 </p>
 
-The [v1.0.0 release](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/tag/v1.0.0) contains the exam study pack. [v1.0.1](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/tag/v1.0.1) provides the updated MATLAB studies and broadside plot. The [latest release](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/latest) contains the English Chapter 2a report and six reproducible radiation-pattern plots.
+The [v1.0.0 release](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/tag/v1.0.0) contains the exam study pack. [v1.0.1](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/tag/v1.0.1) provides the updated MATLAB studies and broadside plot. The [v1.0.2 release](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/tag/v1.0.2) contains the English Chapter 2a report and six reproducible radiation-pattern plots.
+
+## A 900 MHz link between half-wave dipoles
+
+Does the 20 m label give the horizontal distance or the length of the radio path? With a 45° elevation angle, the horizontal reading gives a 28.28 m path and 7.92 µW at the load. A 20 m path gives 15.84 µW. The factor of two follows from inverse-square spreading.
+
+![Modeled load power drops from 15.84 to 7.92 microwatts when the path increases from 20 to 28.28 meters.](friis/range.png)
+
+1. Read the [one-page derivation](friis/link-budget.pdf) for the source voltage convention, mismatch factors, and half-wave dipole pattern.
+2. Run `python friis/link_budget.py` with Python 3.9 or later. The [script](friis/link_budget.py) checks the dipole pattern and both power estimates using the standard library.
+3. To regenerate the figure, install Matplotlib and add `--plot` to the command. Rebuild the [source](friis/link-budget.typ) with `typst compile friis/link-budget.typ` using Libertinus Serif and Linux Biolinum.
+
+The [study archive](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/download/v1.0.3/Antenna-Study-Notes.zip) includes five Vietnamese study notes, their editable sources, and an English reading guide. The estimates assume a free-space path and aligned linear polarization.
 
 ## Course context
 
@@ -31,7 +43,7 @@ The [v1.0.0 release](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-W
 | Program | Electronics and Telecommunications Engineering |
 | Institution | VNUHCM - University of Science |
 | Author | Luong Hai Long |
-| Artifact language | US English Chapter 2a report and repository documentation, with selected Vietnamese coursework artifacts |
+| Artifact language | English link budget, Chapter 2a report and repository documentation, with selected Vietnamese coursework artifacts |
 
 ## Engineering evidence
 

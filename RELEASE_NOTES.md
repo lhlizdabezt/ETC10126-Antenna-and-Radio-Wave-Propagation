@@ -1,3 +1,13 @@
+# v1.0.3 - Compare two range assumptions for a 900 MHz dipole link
+
+The new one-page derivation compares two readings of a 20 m dimension at 45° elevation. The longer path gives half the load power. The Python calculation checks both results, the broadside directivity, and the axial nulls.
+
+- `Friis-Study.zip` contains the English PDF, Typst source, plot, and Python script. Extract it and run `python friis/link_budget.py`.
+- `Antenna-Study-Notes.zip` contains five original Vietnamese study notes with the student number removed, their editable sources, a diagram, and an English guide.
+- `SHA256SUMS-v1.0.3.txt` lists the checksums of the four downloads.
+
+See the releases for [Chapter 2a](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/tag/v1.0.2) and [MATLAB studies](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/tag/v1.0.1).
+
 # v1.0.0 - Public Course Portfolio
 
 This release publishes a curated, evidence-backed portfolio for ETC10126 Antenna and Radio-Wave Propagation, class 23DTV_CLC1.

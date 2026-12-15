@@ -106,3 +106,8 @@ assets/*.svg
 !chapter-2a/figures/bai14_patterns.png
 !chapter-2a/figures/bai15_pattern.png
 !chapter-2a/figures/bai16_pattern.png
+
+# Friis link budget
+!friis/link-budget.pdf
+!friis/link-budget.typ
+!friis/range.png
