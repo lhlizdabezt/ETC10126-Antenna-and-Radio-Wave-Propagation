@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/github/course-hero.svg" alt="ETC10126 Antenna and Radio-Wave Propagation course portfolio" width="100%" />
+  <img src="assets/github/course-hero.svg" alt="Schematic of a four-element broadside antenna array" width="100%" />
 </p>
 
 <h1 align="center">ETC10126 Antenna and Radio-Wave Propagation</h1>
@@ -15,8 +15,10 @@
 This repository presents worked examples for antenna theory and radio-wave propagation. It includes Typst derivations, MATLAB radiation-pattern models, and review notes on array geometry, far-field assumptions, and link-budget calculations.
 
 <p align="center">
-  <img src="assets/github/course-evidence-motion.gif" alt="Animated course evidence overview for fields, antenna parameters, arrays, and propagation" width="900" />
+  <img src="assets/github/course-evidence-motion.gif" alt="Normalized array-factor amplitude for a four-element broadside array at 0, 60, and 90 degrees" width="900" />
 </p>
+
+The bars sample the normalized array-factor amplitude every 3° from the positive array axis. Four equally weighted elements are spaced 0.3 wavelengths apart and driven in phase. The amplitude reaches 1 at broadside (90°). The [MATLAB study](BroadSide_EndFire_BaiHoc.m) uses this geometry. A [static plot](assets/github/course-evidence-preview.png) shows the same samples.
 
 The [v1.0.0 release](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/tag/v1.0.0) contains the exam study pack. [v1.0.1](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/tag/v1.0.1) provides the updated MATLAB studies and broadside plot. The [v1.0.2 release](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/tag/v1.0.2) contains the English Chapter 2a report and six reproducible radiation-pattern plots.
 
@@ -37,7 +39,6 @@ The [study archive](https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wa
 | Field | Value |
 |---|---|
 | Course | Antenna and Radio-Wave Propagation |
-| Official course title | Anten va truyen song |
 | Course code | ETC10126 |
 | Class | 23DTV_CLC1 |
 | Program | Electronics and Telecommunications Engineering |
@@ -109,7 +110,9 @@ exportgraphics(figure(6), 'assets/github/four-element-broadside-pattern.png', ..
     'Resolution', 160, 'BackgroundColor', 'white', 'Padding', 18)
 ```
 
-### Regenerate the repository motion asset
+### Rebuild the array-factor plot
+
+Use Python 3.10 or later with Pillow 10 or later. The [renderer](scripts/render_course_motion.py) sums the four element phasors, checks broadside amplitude and symmetry, and writes a PNG and a three-frame GIF.
 
 ```powershell
 python -X utf8 scripts\render_course_motion.py
@@ -117,10 +120,10 @@ python -X utf8 scripts\render_course_motion.py
 
 ## Validation record
 
-- The antenna-array solution was previously cold-audited as a two-page A4 artifact with a valid text layer and page bounds.
+- The two-page antenna-array solution has searchable text on both A4 pages.
 - Its geometry checks covered 200 randomized cases, its array-factor equivalence checks covered 1,150 randomized cases, and three phase-sign cases were verified.
-- Published Typst sources are recompiled before a release. Final PDFs are checked for page count, missing glyphs, replacement characters, empty pages, clipping, and filename integrity.
-- The motion asset is checked for dimensions, frame count, file size, ASCII-safe text, and representative-frame readability.
+- The original notes and the English link-budget derivation use different examples. Check the source voltage convention and range definition before comparing values.
+- The plot shows amplitude. Square each value to obtain normalized power.
 
 ## Academic use and provenance
 

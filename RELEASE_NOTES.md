@@ -1,3 +1,9 @@
+# v1.0.4 - Four-element broadside array
+
+The three-frame plot highlights the calculated array-factor amplitude at 0°, 60°, and 90° for four equally weighted elements spaced 0.3 wavelengths apart with zero progressive phase. The renderer checks symmetry and unit broadside amplitude. The bars stay fixed while the sample highlight changes.
+
+The plot archive includes the Python renderer, the MATLAB study and its phasor helper. The two separate study downloads retain the 900 MHz link-budget example and the original course notes.
+
 # v1.0.3 - Compare two range assumptions for a 900 MHz dipole link
 
 The new one-page derivation compares two readings of a 20 m dimension at 45° elevation. The longer path gives half the load power. The Python calculation checks both results, the broadside directivity, and the axial nulls.

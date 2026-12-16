@@ -1,15 +1,15 @@
 cff-version: 1.2.0
-message: "If this course portfolio supports your study or review, cite this repository and its v1.0.3 release."
+message: "If this course portfolio supports your study or review, cite this repository and its v1.0.4 release."
 title: "ETC10126 Antenna and Radio-Wave Propagation"
 type: dataset
 authors:
   - family-names: "Luong"
     given-names: "Hai Long"
     email: "22207056@student.hcmus.edu.vn"
-version: 1.0.3
-date-released: 2026-12-15
+version: 1.0.4
+date-released: 2026-12-17
 repository-code: "https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation"
-url: "https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/tag/v1.0.3"
+url: "https://github.com/lhlizdabezt/ETC10126-Antenna-and-Radio-Wave-Propagation/releases/tag/v1.0.4"
 keywords:
   - antenna theory
   - radio-wave propagation
